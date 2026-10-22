@@ -1,0 +1,15 @@
+/* As cores vão para as camadas na ordem em que elas aparecem no gráfico. */
+
+:root {
+  --plot-height:        440px;
+  --plot-font-size:     12px;
+  --plot-margin-left:   50px;
+  --plot-margin-bottom: 40px;
+
+  --plot-axis-color: var(--gray-53);
+  --plot-grid-color: var(--gray-92);
+
+  --plot-color-1: var(--usp-blue);
+  --plot-color-2: var(--ib-dark-blue);
+  --plot-color-3: var(--usp-yellow);
+}

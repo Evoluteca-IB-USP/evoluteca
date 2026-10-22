@@ -1,0 +1,37 @@
+/* O que vale para uma peça só, com o nome dela na frente. O que várias peças usam fica em colors, typography e sizes. */
+
+:root {
+  --card-min-width:  260px;
+  --card-title-size: 1.15rem;
+
+  --slider-track-height: 4px;
+  --slider-thumb-size:  16px;
+  --slider-track-color: var(--gray-92);
+
+  --stripe-height:       6px;
+  --stripe-top-color:    var(--usp-yellow);
+  --stripe-bottom-color: var(--usp-cyan);
+
+  --logo-bar-height:  40px;
+  --logo-bar-color:   var(--usp-blue);
+  --logo-opacity:     0.95;
+  --ib-logo-height:   26px;
+  --usp-logo-height:  22px;
+
+  --brand-name-size:           1.7rem;
+  --brand-name-letter-spacing: -0.01em;
+  --brand-line-height:         1.1;
+
+  --menu-size:             0.82rem;
+  --menu-letter-spacing:   0.06em;
+  --menu-active-thickness: 2px;
+
+  --footer-background:       var(--ib-dark-blue);
+  --footer-text-color:       rgba(255, 255, 255, 0.70);
+  --footer-link-color:       rgba(255, 255, 255, 0.55);
+  --footer-size:             0.9rem;
+  --footer-title-size:       1.15rem;
+  --footer-column-min-width: 200px;
+  --footer-ib-logo-height:   112px;
+  --footer-usp-logo-height:  52px;
+}

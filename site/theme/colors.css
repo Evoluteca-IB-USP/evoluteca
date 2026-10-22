@@ -1,0 +1,29 @@
+/* O número no nome é a luminosidade OKLCH: 0 é preto, 100 é branco.
+   A paleta só é usada aqui no tema; o resto do site usa os papéis abaixo dela. */
+
+:root {
+  --usp-yellow:   #ffb500;
+  --usp-blue:     #1094ab;
+  --usp-cyan:     #00c5d4;
+  --ib-dark-blue: #142560;
+
+  --white-100: #ffffff;
+  --gray-36:   #3d3d3d;
+  --gray-53:   #6b6b6b;
+  --gray-92:   #e5e5e5;
+  --gray-97:   #f5f5f5;
+  --blue-53:   #0d7a8d;
+  --blue-46:   #0a6474;
+
+  --text-color:           var(--gray-36);
+  --muted-text-color:     var(--gray-53);
+  --title-color:          var(--ib-dark-blue);
+  --inverse-text-color:   var(--white-100);
+  --surface-color:        var(--gray-97);
+  --surface-border-color: var(--gray-92);
+
+  --action-color:        var(--usp-blue);
+  --action-color-hover:  var(--blue-53);
+  --action-color-active: var(--blue-46);
+  --focus-color:         var(--ib-dark-blue);
+}

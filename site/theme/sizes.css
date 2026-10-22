@@ -1,0 +1,22 @@
+:root {
+  --space-4:   4px;
+  --space-8:   8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-40: 40px;
+  --space-64: 64px;
+
+  --corner-radius:       4px;
+  --corner-radius-small: 2px;
+  --round-radius:        50%;
+  --border-width:        1px;
+
+  --focus-ring-width:  2px;
+  --focus-ring-offset: 2px;
+
+  --page-max-width: 1170px;
+  --text-max-width:   68ch;
+}

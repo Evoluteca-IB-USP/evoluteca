@@ -1,0 +1,11 @@
+/* Também vale para o h2 de um painel e para o título de um gráfico. */
+.section-title,
+.panel > h2,
+.plot-area h2 {
+  margin: 0;
+  font-size: var(--section-title-size);
+  font-weight: var(--bold-weight);
+  letter-spacing: var(--uppercase-letter-spacing);
+  text-transform: uppercase;
+  color: var(--muted-text-color);
+}

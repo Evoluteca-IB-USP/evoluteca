@@ -1,0 +1,12 @@
+/* fluidRow e column: doze colunas, como no Bootstrap. */
+
+.grid-row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-16) var(--space-28);
+}
+
+.grid-column {
+  grid-column: span var(--width);
+  min-width: 0;
+}

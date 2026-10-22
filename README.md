@@ -1,20 +1,13 @@
 # Evoluteca
 
-Projeto de extensão do para o Ciclo Avancado do curso de Ciencias Moleculares USP
+Simuladores de evolução e genética.
 
-Para rodar localmente:
+## Rodar
 
-    python3 -m http.server 8000
+Servir a pasta e abrir no navegador: `python3 -m http.server 8000`.
 
-## Pastas
+## Criar um simulador
 
-| Pasta | O que tem |
-|---|---|
-| `simuladores/` | Um simulador por pasta, com o modelo em `modelo.js`. A lista de modelos está em `catalogo.js`. |
-| `r/` | Funções do R para escrever simuladores. |
-| `aparencia/` | Todo o visual. Cor, medida e fonte. |
-| `motor/` | Transforma um simulador em página.  |
-| `externo/` | [libRmath.js](https://github.com/R-js/libRmath.js). |
-| `ferramentas/`, `r/testes/` | Para testes e manutencao no futuro |
-
-`__pacote__` é o arquivo que reúne o que uma pasta oferece para fora.
+1. Copie `apps/genetic-drift/` com outro nome.
+2. Escreva o `app.js` como um app Shiny (na maioria dos caosos).
+3. Acrescente o simulador em `apps/catalog.js`.

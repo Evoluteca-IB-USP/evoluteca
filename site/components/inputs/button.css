@@ -1,0 +1,27 @@
+.button {
+  font: inherit;
+  font-weight: var(--bold-weight);
+  letter-spacing: var(--uppercase-letter-spacing);
+  text-transform: uppercase;
+  color: var(--inverse-text-color);
+  background: var(--action-color);
+  border: var(--border-width) solid var(--action-color);
+  border-radius: var(--corner-radius);
+  padding: var(--space-12) var(--space-16);
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--action-color-hover);
+  border-color: var(--action-color-hover);
+}
+
+.button:active {
+  background: var(--action-color-active);
+  border-color: var(--action-color-active);
+}
+
+.button:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-color);
+  outline-offset: var(--focus-ring-offset);
+}

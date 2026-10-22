@@ -1,0 +1,75 @@
+/* Regras em dobro: -webkit vale para Chrome e Safari, -moz para Firefox, e o CSS não deixa juntar.
+   Ao mudar uma, mude a outra igual. */
+
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: var(--slider-thumb-size);
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  --filled: 0%;
+}
+
+.slider::-webkit-slider-runnable-track {
+  height: var(--slider-track-height);
+  border-radius: var(--corner-radius-small);
+  background: linear-gradient(to right, var(--action-color) var(--filled), var(--slider-track-color) var(--filled));
+}
+
+.slider::-moz-range-track {
+  height: var(--slider-track-height);
+  border-radius: var(--corner-radius-small);
+  background: linear-gradient(to right, var(--action-color) var(--filled), var(--slider-track-color) var(--filled));
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: var(--slider-thumb-size);
+  height: var(--slider-thumb-size);
+  margin-top: calc((var(--slider-track-height) - var(--slider-thumb-size)) / 2);
+  border: none;
+  border-radius: var(--round-radius);
+  background: var(--action-color);
+}
+
+.slider::-moz-range-thumb {
+  width: var(--slider-thumb-size);
+  height: var(--slider-thumb-size);
+  border: none;
+  border-radius: var(--round-radius);
+  background: var(--action-color);
+}
+
+.slider:hover::-webkit-slider-thumb {
+  background: var(--action-color-hover);
+}
+
+.slider:hover::-moz-range-thumb {
+  background: var(--action-color-hover);
+}
+
+.slider:active::-webkit-slider-thumb {
+  background: var(--action-color-active);
+}
+
+.slider:active::-moz-range-thumb {
+  background: var(--action-color-active);
+}
+
+.slider:focus-visible {
+  outline: none;
+}
+
+.slider:focus-visible::-webkit-slider-thumb {
+  outline: var(--focus-ring-width) solid var(--focus-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.slider:focus-visible::-moz-range-thumb {
+  outline: var(--focus-ring-width) solid var(--focus-color);
+  outline-offset: var(--focus-ring-offset);
+}

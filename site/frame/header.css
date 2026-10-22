@@ -1,0 +1,117 @@
+/* O alto de toda página: listras da USP, barra de logos, cabeçalho e menu. */
+
+.top-stripe,
+.bottom-stripe {
+  height: var(--stripe-height);
+}
+
+.top-stripe {
+  background: var(--stripe-top-color);
+}
+
+.bottom-stripe {
+  background: var(--stripe-bottom-color);
+}
+
+.logo-bar {
+  height: var(--logo-bar-height);
+  background: var(--logo-bar-color);
+}
+
+.logo-bar .page-column {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  height: 100%;
+}
+
+.institutional-logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  opacity: var(--logo-opacity);
+}
+
+.institutional-logo:hover {
+  opacity: 1;
+}
+
+.institutional-logo:focus-visible {
+  outline-color: var(--inverse-text-color);
+}
+
+.institutional-logo img {
+  display: block;
+  width: auto;
+}
+
+.ib-logo {
+  height: var(--ib-logo-height);
+}
+
+.usp-logo {
+  height: var(--usp-logo-height);
+}
+
+.site-header {
+  background: var(--surface-color);
+  border-bottom: var(--border-width) solid var(--surface-border-color);
+}
+
+.site-header .page-column {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-24);
+  padding-block: var(--space-16);
+}
+
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: var(--brand-line-height);
+  text-decoration: none;
+  color: var(--title-color);
+}
+
+.brand:hover {
+  color: var(--title-color);
+}
+
+.brand-name {
+  font-size: var(--brand-name-size);
+  font-weight: var(--bold-weight);
+  letter-spacing: var(--brand-name-letter-spacing);
+}
+
+.brand-institution {
+  font-weight: var(--bold-weight);
+}
+
+.site-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.menu-item {
+  padding: var(--space-8) var(--space-12);
+  border-bottom: var(--menu-active-thickness) solid transparent;
+  font-size: var(--menu-size);
+  font-weight: var(--bold-weight);
+  letter-spacing: var(--menu-letter-spacing);
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--muted-text-color);
+}
+
+.menu-item:hover {
+  color: var(--action-color-active);
+}
+
+.menu-item[aria-current="page"] {
+  color: var(--action-color-active);
+  border-bottom-color: var(--action-color);
+}

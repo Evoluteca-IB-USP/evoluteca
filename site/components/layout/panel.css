@@ -1,0 +1,13 @@
+.panel {
+  display: grid;
+  gap: var(--space-16);
+  margin-bottom: var(--space-20);
+  padding: var(--space-16) var(--space-20) var(--space-20);
+  background: var(--surface-color);
+  border: var(--border-width) solid var(--surface-border-color);
+  border-radius: var(--corner-radius);
+}
+
+.panel > .button {
+  justify-self: start;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simuladores · Evoluteca</title>
+  <meta name="description" content="Os simuladores da Evoluteca.">
+  <link rel="icon" type="image/png" href="../site/images/ib-icon-blue.png">
+  <link rel="stylesheet" href="../site/index.css">
+</head>
+<body>
+
+  <main id="root" class="page-column"></main>
+
+  <script type="module">
+    import { mountFrame, mountCatalog, mountSimulator } from "../site/index.js";
+    import { catalog } from "../apps/catalog.js";
+
+    // Sem ?s= é o catálogo; com ?s=genetic-drift é a página daquele simulador.
+    const root = document.getElementById("root");
+    const entry = catalog.find((e) => e.id === new URLSearchParams(location.search).get("s"));
+
+    mountFrame();
+    entry ? mountSimulator(root, entry) : mountCatalog(root, catalog);
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--body-size);
+  font-weight: var(--text-weight);
+  line-height: var(--text-line-height);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-column {
+  margin-inline: auto;
+  padding-inline: var(--space-20);
+  max-width: var(--page-max-width);
+}
+
+main {
+  padding-block: var(--space-40) var(--space-64);
+}

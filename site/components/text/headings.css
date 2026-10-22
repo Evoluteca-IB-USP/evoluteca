@@ -1,0 +1,7 @@
+h1 {
+  margin: 0 0 var(--space-24);
+  font-size: var(--page-title-size);
+  font-weight: var(--text-weight);
+  line-height: var(--title-line-height);
+  color: var(--title-color);
+}

@@ -1,0 +1,17 @@
+.input-container {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.input-container label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-8);
+  font-weight: var(--bold-weight);
+}
+
+.input-value {
+  color: var(--action-color-hover);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,14 @@
+a {
+  color: var(--action-color-hover);
+  text-underline-offset: var(--underline-offset);
+}
+
+a:hover {
+  color: var(--action-color-active);
+}
+
+a:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-color);
+  outline-offset: var(--focus-ring-offset);
+  border-radius: var(--corner-radius-small);
+}
